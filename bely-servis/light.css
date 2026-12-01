@@ -1,0 +1,47 @@
+.g13[data-theme="mono"] {
+  color-scheme: light;
+  background: #f5f5f3;
+  --tone: #252525;
+  --tone-halo: #e7e7e4;
+}
+.g13[data-theme="mono"] body.garage-13 {
+  --ink: #171717;
+  --line: #dededa;
+  background: radial-gradient(ellipse at 75% 4%, #fff, transparent 32rem), #f5f5f3;
+}
+.g13[data-theme="mono"] .top { border-color: #2222; }
+.g13[data-theme="mono"] .hero.showcase {
+  color: #171717;
+  background: radial-gradient(ellipse at 73% 50%, #fff, transparent 58%), linear-gradient(120deg, #fff, #e1e1de);
+  box-shadow: inset 0 0 0 1px #fff, 0 19px 42px -26px #3a3a3a75;
+}
+.g13[data-theme="mono"] .showcase::before { opacity: .06; }
+.g13[data-theme="mono"] .showcase h1 {
+  background: none;
+  color: #151515;
+}
+.g13[data-theme="mono"] .showcase .intro p:not(.eyebrow),
+.g13[data-theme="mono"] :is(.booking small, .booking .example, footer, .route address) { color: #454545; }
+.g13[data-theme="mono"] .showcase .text-link:hover { color: #525252; }
+.g13[data-theme="mono"] :is(.showcase,.booking,.route) .button {
+  background: #222;
+  color: #fff;
+  border-color: #222;
+  box-shadow: 0 8px 18px -9px #1119;
+}
+.g13[data-theme="mono"] .instrument { box-shadow: none; }
+.g13[data-theme="mono"] .instrument::before { border-color: #20202026; }
+.g13[data-theme="mono"] .catalog .service-card {
+  background: linear-gradient(150deg,#fff,#eeeeec);
+  border-color: #d7d7d3;
+  box-shadow: 0 10px 24px -19px #2228;
+}
+.g13[data-theme="mono"] .service-card::before { background: linear-gradient(150deg, #f8f8f7, #dcdcd7); }
+.g13[data-theme="mono"] .service-card :is(.symptom,p) { color: #4a4a4a; }
+.g13[data-theme="mono"] .card-foot { border-color: #2222; }
+.g13[data-theme="mono"] .card-foot a,
+.g13[data-theme="mono"] #result { color: #222; background: #e8e8e5; }
+.g13[data-theme="mono"] .booking,
+.g13[data-theme="mono"] .route { color: #171717; background: #f0f0ee; border-color: #d9d9d5; }
+.g13[data-theme="mono"] .booking form { color: #171717; background: #fff; border-color: #dededa; box-shadow: 0 10px 26px -18px #2226; }
+.g13[data-theme="mono"] .booking :is(input,textarea) { color: #171717; background: #fafaf9; border-color: #b7b7b3; }
