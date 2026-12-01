@@ -148,10 +148,18 @@ body:is(.garage-13,.tomskaya){background:radial-gradient(ellipse at 86% 0,rgb(va
 
 .demo-note{margin-top:12px;padding:8px 12px;border:1px solid currentColor;border-radius:6px;font-size:.875rem;opacity:.85}
 /* Workshop hero illustrations */
+.g13[data-theme="red"] .illustrated-hero { --vehicle-hue: -23deg; }
+.g13[data-theme="blue"] .illustrated-hero { --vehicle-hue: 168deg; }
+.g13[data-theme="mint"] .illustrated-hero { --vehicle-hue: 107deg; }
+
+.g13[data-theme] .hero.illustrated-hero {
+ background:radial-gradient(ellipse at 82% 55%,var(--tone-halo),transparent 44%),#0c0c0e;
+}
+.g13 .illustrated-hero:before { opacity:.09; }
 .g13 .illustrated-hero .hero-vehicle {
  position:absolute;
  z-index:1;
- inset:10% 1.5% 7% 44%;
+ inset:3% -2% 2% 40%;
  margin:0;
  display:grid;
  align-items:center;
@@ -161,15 +169,29 @@ body:is(.garage-13,.tomskaya){background:radial-gradient(ellipse at 86% 0,rgb(va
  display:block;
  width:100%;
  height:auto;
- border-radius:16px;
- mask-image:radial-gradient(ellipse 66% 64% at 52% 50%,#000 57%,transparent 100%);
+ filter:grayscale(1) sepia(.34) saturate(1.45) hue-rotate(var(--vehicle-hue,0deg)) contrast(1.12);
+ mask-image:linear-gradient(to right,transparent 0%,#000 15% 84%,transparent 100%),linear-gradient(to bottom,transparent 0%,#000 14% 78%,transparent 100%);
+ mask-composite:intersect;
+}
+.g13 .illustrated-hero .hero-vehicle:after {
+ content:"";
+ position:absolute;
+ inset:auto 13% 13% 13%;
+ height:18%;
+ background:radial-gradient(ellipse,color-mix(in srgb,var(--tone) 30%,transparent),transparent 70%);
+ filter:blur(16px);
+ z-index:-1;
 }
 @media(min-width:651px) {
  .g13 .illustrated-hero .intro { width:52%; }
 }
 @media(max-width:650px) {
- .g13 .hero.illustrated-hero { padding-bottom:24px; }
- .g13 .illustrated-hero .hero-vehicle { position:relative; inset:auto; margin:4px -12px -14px; }
+ .g13 .hero.illustrated-hero { padding-bottom:16px; }
+ .g13 .illustrated-hero .hero-vehicle {
+  position:relative;
+  inset:auto;
+  margin:6px -20px -10px;
+ }
 }
 @media(prefers-reduced-motion:no-preference) {
  .g13 .hero-vehicle { animation:intro-in .9s ease-out both; }
