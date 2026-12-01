@@ -147,3 +147,30 @@ body:is(.garage-13,.tomskaya){background:radial-gradient(ellipse at 86% 0,rgb(va
 @media(hover:hover){.g13[data-theme] .catalog .service-card:hover{border-color:var(--tone)}.g13[data-theme] :is(.button,.card-foot a):hover{box-shadow:0 6px 19px color-mix(in srgb,var(--tone) 34%,transparent)}}
 
 .demo-note{margin-top:12px;padding:8px 12px;border:1px solid currentColor;border-radius:6px;font-size:.875rem;opacity:.85}
+/* Workshop hero illustrations */
+.g13 .illustrated-hero .hero-vehicle {
+ position:absolute;
+ z-index:1;
+ inset:10% 1.5% 7% 44%;
+ margin:0;
+ display:grid;
+ align-items:center;
+ pointer-events:none;
+}
+.g13 .hero-vehicle img {
+ display:block;
+ width:100%;
+ height:auto;
+ border-radius:16px;
+ mask-image:radial-gradient(ellipse 66% 64% at 52% 50%,#000 57%,transparent 100%);
+}
+@media(min-width:651px) {
+ .g13 .illustrated-hero .intro { width:52%; }
+}
+@media(max-width:650px) {
+ .g13 .hero.illustrated-hero { padding-bottom:24px; }
+ .g13 .illustrated-hero .hero-vehicle { position:relative; inset:auto; margin:4px -12px -14px; }
+}
+@media(prefers-reduced-motion:no-preference) {
+ .g13 .hero-vehicle { animation:intro-in .9s ease-out both; }
+}
